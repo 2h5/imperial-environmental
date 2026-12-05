@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "static",
+      "runtimeExecutable": "py",
+      "runtimeArgs": ["-m", "http.server", "5173", "--bind", "127.0.0.1"],
+      "port": 5173
+    },
+    {
+      "name": "dist",
+      "runtimeExecutable": "py",
+      "runtimeArgs": ["-m", "http.server", "5174", "--bind", "127.0.0.1", "--directory", "dist"],
+      "port": 5174
+    }
+  ]
+}
