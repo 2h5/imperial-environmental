@@ -17,11 +17,12 @@ const PAGES = ['index.html', 'services.html', 'power-washing.html', 'regulatory-
 // The live address, no trailing slash, e.g. 'https://www.example.com'. Leave empty until it is known.
 // When set, each page in dist/ gets a canonical link and og:url, and its sharing image becomes a full
 // address (link previews on most sites ignore a relative one). The project files are not changed.
-const SITE_URL = '';
+const SITE_URL = 'https://ny-ies.com';
 
 function withSiteUrl(page, html) {
   if (!SITE_URL) return html;
-  const url = SITE_URL + '/' + (page === 'index.html' ? '' : page);
+  // Cloudflare Pages 308-redirects /about.html to /about, so the canonical is the clean address
+  const url = SITE_URL + '/' + (page === 'index.html' ? '' : page.replace(/\.html$/, ''));
   const eol = html.includes('\r\n') ? '\r\n' : '\n';
   return html
     .replace(/(<meta property="og:image" content=")(?![a-z]+:)([^"]+)(")/i, (m, a, ref, c) => a + SITE_URL + '/' + ref + c)

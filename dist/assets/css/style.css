@@ -1299,7 +1299,8 @@ html.lightbox-open { overflow: hidden; }
 .creds small { color: var(--stone); font-size: .82rem; }
 .creds .n { font-size: var(--fs-label); color: var(--stone); font-variant-numeric: tabular-nums; letter-spacing: .06em; }
 .tile--clock { grid-column: 1 / span 5; padding: 0; overflow: hidden; }
-.tile--clock .frame { border-radius: 0; aspect-ratio: 16 / 11; }
+.tile--clock .clock-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; aspect-ratio: 16 / 11; background: var(--paper); }
+.tile--clock .frame { border-radius: 0; height: 100%; }
 .tile--clock .tile__in { padding: clamp(26px, 3vw, 44px); }
 .tile--motto { grid-column: 6 / -1; background: var(--spruce); color: var(--on-spruce); border-color: var(--spruce); position: relative; overflow: hidden; }
 .tile--motto .tile__label { border-color: rgba(236, 234, 227, .16); }

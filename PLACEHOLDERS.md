@@ -33,9 +33,9 @@ Still to confirm:
 
 ## About page
 - Owner name: filled in as Nick Mgeladze (name panel, About paragraph, "Off the clock"). The background and hobby copy around it is still invented, see below.
-- About copy ("A local contractor who still answers the phone…"): draft, owner to rewrite with their real story
+- About copy ("A local contractor who still answers the phone…"): placeholder, kept deliberately generic (no invented work history). Owner can swap in their real story.
 - Credentials list: Asbestos Supervisor certification, EPA Lead Renovator (RRP), OSHA 40-hour HAZWOPER, Mold remediation training, OSHA 30 Construction. All generic; confirm and add the real ones.
-- "Off the clock" (restoring old furniture, "Saturdays in the wood shop") copy and `assets/img/woodworking.jpg`: invented, replace with the owner's real hobby
+- "Off the clock": fishing and hunting, per the client. Copy is deliberately generic (no places, catches or trophies) so nothing in it needs backing up. Photos are stock (`hobby-fishing.jpg`, `hobby-hunting.jpg`), not the owner's own.
 - Motto "Do it right, prove it, and leave it better than we found it." and its note: draft, owner to confirm
 - "How we work" values (Safety first / Plain answers / Documented): draft copy
 

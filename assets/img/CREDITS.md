@@ -24,7 +24,8 @@ as noted below. `thumbs/` holds 900px copies of the same files for previews and 
 | `cleanroom.jpg` | Process "Clear" | https://unsplash.com/photos/two-scientists-in-protective-suits-working-in-a-cleanroom-kE6NIL-2QWI |
 | `room-clear.jpg` | Process "Document" | https://unsplash.com/photos/an-empty-room-with-hard-wood-floors-and-white-walls-OFzyANwBIwM |
 | `owner.jpg` | Former about portrait placeholder, no longer used (replaced by `owner-portrait.jpg`) | https://unsplash.com/photos/man-standing-in-a-room-under-construction-ZHRt6KThVOw |
-| `woodworking.jpg` | About, "Off the clock" | https://unsplash.com/photos/person-marking-wooden-board-with-pencil-GfYA6q5ESLI |
+| `hobby-fishing.jpg` | About, "Off the clock" (left half) | https://unsplash.com/photos/selective-focus-photography-of-boat-tip-3nalUfmyG-s |
+| `hobby-hunting.jpg` | About, "Off the clock" (right half) | https://unsplash.com/photos/a-ladder-in-the-middle-of-a-forest-PZoMDIOKPPQ |
 
 Downloaded but not currently used (kept as spares):
 
@@ -33,6 +34,7 @@ Downloaded but not currently used (kept as spares):
 | `hero-loft-bw.jpg` | https://unsplash.com/photos/empty-room-with-large-windows-and-natural-light-0HVDb90iykM (previous black-and-white hero) |
 | `mold.jpg` | https://unsplash.com/photos/weathered-white-wall-with-circular-stains-and-rust-28EbNovFJBI (previous mold photo, film border cropped) |
 | `fishing.jpg` | https://unsplash.com/photos/landscape-photo-of-man-fishing-on-river-near-mountain-alps-qr7tsSwDOg0 (previous hobby photo, do not reuse: too close to the flyer) |
+| `woodworking.jpg` | https://unsplash.com/photos/person-marking-wooden-board-with-pencil-GfYA6q5ESLI (previous "Off the clock" photo) |
 | `light-wall.jpg` | https://unsplash.com/photos/sunlit-interior-with-sofa-and-table-ehxwis6Ltxg |
 | `facade.jpg` | https://unsplash.com/photos/white-modern-cement-building-under-blue-sky-RFDP7_80v5A |
 | `nyc.jpg` | https://unsplash.com/photos/manhattan-skyline-and-brooklyn-bridge-SVVTZtTGyaU |
